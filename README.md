@@ -1,5 +1,5 @@
 # 💫 About Me:
-- I'm currently working as a Software Developer @elandia.
+- I'm currently working as a Software Engineer @elandia.
 - A curious mind who loves bringing ideas to life through code.
 
 
