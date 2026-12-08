@@ -2,21 +2,12 @@
 
 <a href="https://mahmoud-hany.vercel.app"><img src="https://www.gitskins.com/api/readme-reference/hero?username=mahmoud-hany-ezzat&theme=neon&role=Software%20Engineer%20%C2%B7%20Full-stack&location=Alexandria%2C%20Egypt&v=readme-reference-2" width="100%" alt="Mahmoud Hany profile banner" /></a>
 
-<br/>
-
 <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Software%20Engineer%20%C2%B7%20Full-stack;Node.js%20%C2%B7%20React%20%C2%B7%20PostgreSQL;Real-time%20systems%20%C2%B7%20APIs%20%C2%B7%20Web%20security;Teaching%20code%20as%20%40pseudo.explains" alt="Software Engineer · Full-stack" />
 
-<br/>
-
-<a href="https://mahmoud-hany.vercel.app"><img src="https://img.shields.io/badge/Portfolio-3FE8D3?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mahmoud-hany-ezzat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-<a href="mailto:mahmoud.hany.mahmoud@outlook.com"><img src="https://img.shields.io/badge/Email-7B5CFF?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0d1117" alt="Email" /></a>
-<a href="https://mahmoud-hany.vercel.app/Mahmoud-Hany-Resume.pdf"><img src="https://img.shields.io/badge/Resume-00FFA3?style=for-the-badge&logo=readthedocs&logoColor=0d1117&labelColor=0d1117" alt="Resume" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Mahmoud-Hany-Ezzat&style=for-the-badge&color=7B5CFF&label=Profile+views" alt="Profile views" />
-<a href="https://github.com/Mahmoud-Hany-Ezzat?tab=followers"><img src="https://img.shields.io/github/followers/Mahmoud-Hany-Ezzat?style=for-the-badge&color=00FFA3&labelColor=0d1117&label=Followers" alt="Followers" /></a>
+<a href="https://mahmoud-hany.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7B5CFF?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mahmoud-hany-ezzat"><img src="https://img.shields.io/badge/LinkedIn-C850C0?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:mahmoud.hany.mahmoud@outlook.com"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge" alt="Email" /></a>
+<a href="https://mahmoud-hany.vercel.app/Mahmoud-Hany-Resume.pdf"><img src="https://img.shields.io/badge/Resume-F0B95E?style=for-the-badge" alt="Resume" /></a>
 
 </div>
 
@@ -144,26 +135,5 @@ I run **Pseudo**, a channel of short programming lessons: one concept per video,
 <div align="center">
 
 <img src="https://www.gitskins.com/api/section/stats?username=mahmoud-hany-ezzat&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
-
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=mahmoud-hany-ezzat&theme=neon&style=aura" width="100%" alt="Contribution activity" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<div align="center">
-
-## 🤝 Let's build something
-
-Open to full-stack roles and collaborations where the product matters.
-
-<a href="mailto:mahmoud.hany.mahmoud@outlook.com"><img src="https://img.shields.io/badge/Say_hello-7B5CFF?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0d1117" alt="Say hello" /></a>
-<a href="https://www.linkedin.com/in/mahmoud-hany-ezzat"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="Connect on LinkedIn" /></a>
-
-<br/><br/>
-
-***From [Mahmoud Hany](https://mahmoud-hany.vercel.app) · Alexandria, Egypt 🌊***
 
 </div>
