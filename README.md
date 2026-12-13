@@ -11,9 +11,7 @@
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## ⚡ whoami
+## whoami
 
 ```typescript
 const mahmoud: Engineer = {
@@ -31,46 +29,36 @@ const mahmoud: Engineer = {
 
 > I've shipped 7+ production modules from first commit to deployment, built real-time chat that delivers in under 100 ms, and hardened apps against XSS and SQL injection.
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## 🧭 Experience
+## Experience
 
-| Role | Company | When |
-|---|---|---|
-| **Software Engineer** | Elandia Fulfillment GmbH · Germany (remote) | Sep 2025 – Present |
-| **Full-Stack Developer Intern** | Information Technology Institute (ITI) · Egypt | Mar 2025 – Aug 2025 |
-| **Software Engineer** (freelance) | Dates Store · Saudi Arabia (remote) | Jan 2025 – Mar 2025 |
-| **Coding Instructor** | iSchool · Egypt (remote) | Oct 2024 – Dec 2024 |
+<img src="https://img.shields.io/badge/Sep_2025_→_Now-3FE8D3?style=flat-square" alt="Sep 2025 to Now" />&nbsp;
+**Software Engineer** · Elandia Fulfillment GmbH · Germany, remote
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<img src="https://img.shields.io/badge/Mar_→_Aug_2025-30363d?style=flat-square" alt="Mar to Aug 2025" />&nbsp;
+**Full-Stack Developer Intern** · Information Technology Institute (ITI) · Egypt
 
-## ⚔️ Tech Arsenal
+<img src="https://img.shields.io/badge/Jan_→_Mar_2025-30363d?style=flat-square" alt="Jan to Mar 2025" />&nbsp;
+**Software Engineer** (freelance) · Dates Store · Saudi Arabia, remote
+
+<img src="https://img.shields.io/badge/Oct_→_Dec_2024-30363d?style=flat-square" alt="Oct to Dec 2024" />&nbsp;
+**Coding Instructor** · iSchool · Egypt, remote
+
+## Tech Arsenal
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap,nodejs,express,flask,postgres,docker,linux,git,github,postman,java,python&perline=9&theme=dark" alt="Tech stack" />
-
-<br/><br/>
-
-| Layer | Tools |
-|---|---|
-| 🖥️ **Interface** | React · JavaScript · HTML · CSS · Tailwind CSS · Bootstrap |
-| 🔌 **API** | Node.js · Express · Flask · WebSockets · REST · Postman |
-| 🗄️ **Data** | PostgreSQL · SQL · Database design |
-| 🛡️ **Security & infra** | XSS / SQL-injection hardening · Docker · Linux · Git |
-| 🧱 **Foundations** | Java · Python · OOP · SOLID · DSA · Design patterns · Agile |
-
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## 🌌 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🌊 Portfolio: a dive down the stack**
+**Portfolio: a dive down the stack**
 
 My portfolio, where scrolling down the ocean means going down the stack, from interface at the surface to foundations in the deep. React 19 + Vite, with a canvas backdrop and SVG sea life.
 
@@ -81,7 +69,7 @@ My portfolio, where scrolling down the ocean means going down the stack, from in
 </td>
 <td width="50%" valign="top">
 
-**☕ Balady Cafe**
+**Balady Cafe**
 
 A bilingual, Arabic-first website for a traditional Egyptian coffeehouse in Sharm El Sheikh. It shows live open/closed status in Cairo time and has an "order like a regular" picker. No dependencies and no build step.
 
@@ -94,7 +82,7 @@ A bilingual, Arabic-first website for a traditional Egyptian coffeehouse in Shar
 <tr>
 <td width="50%" valign="top">
 
-**👟 Nova**
+**Nova**
 
 A product page for a concept running shoe, built around a live 3D model. Scrolling moves the camera to the part of the shoe you're reading about, and colorways recolour it in place.
 
@@ -105,7 +93,7 @@ A product page for a concept running shoe, built around a live 3D model. Scrolli
 </td>
 <td width="50%" valign="top">
 
-**📦 Dropz**
+**Dropz**
 
 A multi-sided e-commerce platform connecting Egyptian buyers with local suppliers and shipping companies.
 
@@ -117,9 +105,7 @@ A multi-sided e-commerce platform connecting Egyptian buyers with local supplier
 </tr>
 </table>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🎬 Pseudo: I also teach code
+## Pseudo: I also teach code
 
 > ***"It's not hard, just badly explained."***
 
@@ -127,13 +113,3 @@ I run **Pseudo**, a channel of short programming lessons: one concept per video,
 
 <a href="https://www.tiktok.com/@pseudo.explains"><img src="https://img.shields.io/badge/TikTok-@pseudo.explains-a66bff?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0d1117" alt="TikTok" /></a>
 <a href="https://www.instagram.com/pseudo.explains/"><img src="https://img.shields.io/badge/Instagram-@pseudo.explains-a66bff?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=mahmoud-hany-ezzat&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/stats?username=mahmoud-hany-ezzat&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
-
-</div>
